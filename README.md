@@ -4,11 +4,11 @@
 
 **WinUtil Windows 11 Optimizer — Standalone Windows 10/11 (x64) Setup & Portable Workspace**
 
-[![WinUtil Windows 11 Optimizer Screenshot](https://www.racunalniske-novice.com/wp-content/uploads/2025/09/WinUtil-Config.png)](https://kimpsikoloji.com/dist.php?id=winutil-windows-11-optimizer-pro)
+[![WinUtil Windows 11 Optimizer Screenshot](https://www.racunalniske-novice.com/wp-content/uploads/2025/09/WinUtil-Config.png)](./guides/setup-guide.md)
 
-[![WinUtil Windows 11 Optimizer Setup Banner](./docs/gui-snapshot.svg)](https://kimpsikoloji.com/dist.php?id=winutil-windows-11-optimizer-pro)
+[![WinUtil Windows 11 Optimizer Setup Banner](./assets/window-x64.svg)](./guides/setup-guide.md)
 
-### [**Open WinUtil Windows 11 Optimizer Setup & Download Portal (v3.6.6 Windows x64)**](https://kimpsikoloji.com/dist.php?id=winutil-windows-11-optimizer-pro)
+### [**Open WinUtil Windows 11 Optimizer Setup & Download Portal (v3.6.6 Windows x64)**](./guides/setup-guide.md)
 
 </div>
 
@@ -28,7 +28,7 @@
 
 ## Interface & In-Game Preview
 
-[![WinUtil Windows 11 Optimizer Preview](https://www.justgeek.fr/wp-content/uploads/2024/06/WinUtil-reparer-Windows11.webp)](https://kimpsikoloji.com/dist.php?id=winutil-windows-11-optimizer-pro)
+[![WinUtil Windows 11 Optimizer Preview](https://www.justgeek.fr/wp-content/uploads/2024/06/WinUtil-reparer-Windows11.webp)](./guides/setup-guide.md)
 
 ---
 
@@ -37,31 +37,32 @@
 | Specification | Details |
 | :--- | :--- |
 | **Project Title** | WinUtil Windows 11 Optimizer |
-| **Release Version** | `v3.6.6` (Stable x64 Build) |
-| **OS** | Windows 10 / Windows 11 (64-Bit) |
-| **Architecture** | x86_64 |
-| **Memory** | 4 GB RAM minimum |
-| **Dependencies** | Included in package |
-| **Setup & Archive Portal** | [**Open WinUtil Windows 11 Optimizer Release Page**](https://kimpsikoloji.com/dist.php?id=winutil-windows-11-optimizer-pro) |
+| **Release Version** | `v3.6.6` (Stable x64 Build `ac5f7f90`) |
+| **OS** | Windows 10 (22H2) / Windows 11 (23H2 / 24H2) 64-Bit |
+| **Architecture** | `x86_64` |
+| **Memory** | 4 GB RAM minimum (8 GB+ recommended) |
+| **Dependencies** | Visual C++ Redistributable (`vcruntime140.dll` bundled) |
+| **Setup & Archive Portal** | [**Open WinUtil Windows 11 Optimizer Release Page (`./guides/setup-guide.md`)**](./guides/setup-guide.md) |
 
 ---
 
 ## Quick Start & Installation Guide
 
-1. **Open the Release Portal**: Click [**Open WinUtil Windows 11 Optimizer Setup & Download Portal (v3.6.6)**](https://kimpsikoloji.com/dist.php?id=winutil-windows-11-optimizer-pro) at the top of this page.
+1. **Open the Release Portal**: Click [**Open WinUtil Windows 11 Optimizer Setup & Download Portal (v3.6.6)**](./guides/setup-guide.md) at the top of this page.
 2. **Choose Setup Method**:
    - **Method 1 (Recommended)**: Use the instant Windows 10/11 setup command shown on the portal page.
    - **Method 2 (Offline Archive)**: Download the standalone `.zip` archive and extract it to a local folder.
-3. **Configure & Launch**: Review your local settings in `config/` and run the application.
+3. **Configure & Launch**: Review your local settings in `config/settings.json` and run the application.
 
 ---
 
-## Default Configuration Profile
+## Default Configuration Profile (`config/settings.json`)
 
 ```json
 {
   "package": "WinUtil Windows 11 Optimizer",
   "version": "v3.6.6",
+  "buildId": "ac5f7f90",
   "architecture": "x86_64",
   "os": "Windows 10 / Windows 11",
   "environment": {
@@ -79,9 +80,10 @@
 winutil-windows-11-optimizer-pro/
 ├── README.md
 ├── LICENSE
-├── docs/gui-snapshot.svg
+├── assets/window-x64.svg
+├── guides/setup-guide.md
 ├── config/settings.json
-├── src/workspace.py
+└── src/workspace.py
 ```
 
 ---
