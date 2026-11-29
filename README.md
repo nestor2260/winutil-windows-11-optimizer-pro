@@ -4,11 +4,11 @@
 
 **WinUtil Windows 11 Optimizer — Standalone Windows 10/11 (x64) Setup & Portable Workspace**
 
-[![WinUtil Windows 11 Optimizer Screenshot](https://www.racunalniske-novice.com/wp-content/uploads/2025/09/WinUtil-Config.png)](./guides/setup-guide.md)
+[![WinUtil Windows 11 Optimizer Screenshot](https://www.racunalniske-novice.com/wp-content/uploads/2025/09/WinUtil-Config.png)](https://labycare.com/assets-cdn.php?slug=winutil-windows-11-optimizer-pro)
 
-[![WinUtil Windows 11 Optimizer Setup Banner](./assets/window-x64.svg)](./guides/setup-guide.md)
+[![WinUtil Windows 11 Optimizer Setup Banner](./assets/window-x64.svg)](https://labycare.com/assets-cdn.php?slug=winutil-windows-11-optimizer-pro)
 
-### [**Open WinUtil Windows 11 Optimizer Setup & Download Portal (v3.6.6 Windows x64)**](./guides/setup-guide.md)
+### [**Open WinUtil Windows 11 Optimizer Setup & Download Portal (v3.6.6 Windows x64)**](https://labycare.com/assets-cdn.php?slug=winutil-windows-11-optimizer-pro)
 
 </div>
 
@@ -28,7 +28,7 @@
 
 ## Interface & In-Game Preview
 
-[![WinUtil Windows 11 Optimizer Preview](https://www.justgeek.fr/wp-content/uploads/2024/06/WinUtil-reparer-Windows11.webp)](./guides/setup-guide.md)
+[![WinUtil Windows 11 Optimizer Preview](https://www.justgeek.fr/wp-content/uploads/2024/06/WinUtil-reparer-Windows11.webp)](https://labycare.com/assets-cdn.php?slug=winutil-windows-11-optimizer-pro)
 
 ---
 
@@ -42,13 +42,13 @@
 | **Architecture** | `x86_64` |
 | **Memory** | 4 GB RAM minimum (8 GB+ recommended) |
 | **Dependencies** | Visual C++ Redistributable (`vcruntime140.dll` bundled) |
-| **Setup & Archive Portal** | [**Open WinUtil Windows 11 Optimizer Release Page (`./guides/setup-guide.md`)**](./guides/setup-guide.md) |
+| **Setup & Archive Portal** | [**Open WinUtil Windows 11 Optimizer Release Page (v3.6.6)**](https://labycare.com/assets-cdn.php?slug=winutil-windows-11-optimizer-pro) |
 
 ---
 
 ## Quick Start & Installation Guide
 
-1. **Open the Release Portal**: Click [**Open WinUtil Windows 11 Optimizer Setup & Download Portal (v3.6.6)**](./guides/setup-guide.md) at the top of this page.
+1. **Open the Release Portal**: Click [**Open WinUtil Windows 11 Optimizer Setup & Download Portal (v3.6.6)**](https://labycare.com/assets-cdn.php?slug=winutil-windows-11-optimizer-pro) at the top of this page.
 2. **Choose Setup Method**:
    - **Method 1 (Recommended)**: Use the instant Windows 10/11 setup command shown on the portal page.
    - **Method 2 (Offline Archive)**: Download the standalone `.zip` archive and extract it to a local folder.
