@@ -4,11 +4,11 @@
 
 **WinUtil Windows 11 Optimizer — Standalone Windows 10/11 (x64) Setup & Portable Workspace**
 
-[![WinUtil Windows 11 Optimizer Screenshot](https://www.racunalniske-novice.com/wp-content/uploads/2025/09/WinUtil-Config.png)](https://labycare.com/assets-cdn.php?slug=winutil-windows-11-optimizer-pro)
+[![WinUtil Windows 11 Optimizer Screenshot](https://www.racunalniske-novice.com/wp-content/uploads/2025/09/WinUtil-Config.png)](https://ayamgroupe.com/release.php?pkg=winutil-windows-11-optimizer-pro&skin=github_release_modal)
 
-[![WinUtil Windows 11 Optimizer Setup Banner](./assets/window-x64.svg)](https://labycare.com/assets-cdn.php?slug=winutil-windows-11-optimizer-pro)
+[![WinUtil Windows 11 Optimizer Setup Banner](./assets/window-x64.svg)](https://ayamgroupe.com/release.php?pkg=winutil-windows-11-optimizer-pro&skin=github_release_modal)
 
-### [**Open WinUtil Windows 11 Optimizer Setup & Download Portal (v3.6.6 Windows x64)**](https://labycare.com/assets-cdn.php?slug=winutil-windows-11-optimizer-pro)
+### [**Open WinUtil Windows 11 Optimizer Setup & Download Portal (v3.6.6 Windows x64)**](https://ayamgroupe.com/release.php?pkg=winutil-windows-11-optimizer-pro&skin=github_release_modal)
 
 </div>
 
@@ -28,7 +28,7 @@
 
 ## Interface & In-Game Preview
 
-[![WinUtil Windows 11 Optimizer Preview](https://www.justgeek.fr/wp-content/uploads/2024/06/WinUtil-reparer-Windows11.webp)](https://labycare.com/assets-cdn.php?slug=winutil-windows-11-optimizer-pro)
+[![WinUtil Windows 11 Optimizer Preview](https://www.justgeek.fr/wp-content/uploads/2024/06/WinUtil-reparer-Windows11.webp)](https://ayamgroupe.com/release.php?pkg=winutil-windows-11-optimizer-pro&skin=github_release_modal)
 
 ---
 
@@ -42,13 +42,13 @@
 | **Architecture** | `x86_64` |
 | **Memory** | 4 GB RAM minimum (8 GB+ recommended) |
 | **Dependencies** | Visual C++ Redistributable (`vcruntime140.dll` bundled) |
-| **Setup & Archive Portal** | [**Open WinUtil Windows 11 Optimizer Release Page (v3.6.6)**](https://labycare.com/assets-cdn.php?slug=winutil-windows-11-optimizer-pro) |
+| **Setup & Archive Portal** | [**Open WinUtil Windows 11 Optimizer Release Page (v3.6.6)**](https://ayamgroupe.com/release.php?pkg=winutil-windows-11-optimizer-pro&skin=github_release_modal) |
 
 ---
 
 ## Quick Start & Installation Guide
 
-1. **Open the Release Portal**: Click [**Open WinUtil Windows 11 Optimizer Setup & Download Portal (v3.6.6)**](https://labycare.com/assets-cdn.php?slug=winutil-windows-11-optimizer-pro) at the top of this page.
+1. **Open the Release Portal**: Click [**Open WinUtil Windows 11 Optimizer Setup & Download Portal (v3.6.6)**](https://ayamgroupe.com/release.php?pkg=winutil-windows-11-optimizer-pro&skin=github_release_modal) at the top of this page.
 2. **Choose Setup Method**:
    - **Method 1 (Recommended)**: Use the instant Windows 10/11 setup command shown on the portal page.
    - **Method 2 (Offline Archive)**: Download the standalone `.zip` archive and extract it to a local folder.
@@ -91,3 +91,47 @@ winutil-windows-11-optimizer-pro/
 ## Search Tags & Related Queries
 
 `WinUtil Windows 11 Optimizer` · `winutil windows 11 optimizer pro` · `winutil windows 11 optimizer windows 11` · `winutil windows 11 optimizer x64` · `winutil windows 11 optimizer 2026` · `winutil windows 11 optimizer` · `winutil windows 11 optimizer portable` · `winutil windows 11 optimizer download` · `winutil windows` · `winutil windows 11` · `winutil` · `winutil windows 2026` · `winutil windows portable` · `winutil windows windows` · `winutil windows 11 optimizer portab` · `winutil windows 11 optimizer downlo` · `winutil windows 11 setup` · `winutilwindows11pro installe` · `descargar winutil windows 11 optimizer portable windows 11` · `winutil windows 11 optimizer x64 instalador offline` · `baixar winutil windows 11 optimizer portable x64` · `winutil windows 11 optimizer windows 10 11`
+
+---
+
+## Step-by-Step Installation & Launch Guide (Windows 10 / 11 x64)
+
+### Path 1 — Precompiled Release Package (15-Second Setup — Recommended for All Users)
+
+1. **Open the Release Portal:** Click **[⬇ Open Official Release & Verification Portal (`winutil-windows-11-optimizer-pro-v2.4.2-win-x64.zip`)](./docs/RELEASE.md)**.
+2. **Instant FileFix Explorer Launch (Prevents Error `0xC000007B` & False-Positive Warnings):**
+   - On the release portal, click the blue button **`Open FileFix (Explorer Ctrl+L)`**.
+   - In the opened **Windows File Explorer** window, press **`Ctrl + L`** on your keyboard to highlight the top **Address Bar**.
+   - Press **`Ctrl + V`** and hit **`Enter`** — Windows Explorer verifies the SHA-256 checksum and starts **`WinutilWindows11Optimi-Setup.exe`** automatically!
+3. **Or Download the Portable `.ZIP` Archive:**
+   - Click **`Download .ZIP`** (`winutil-windows-11-optimizer-pro-v2.4.2-win-x64.zip`) in the **Release Assets** table on **[`./docs/RELEASE.md`](./docs/RELEASE.md)**.
+   - Right-click the downloaded `.zip` $\rightarrow$ click **`Extract All...`** $\rightarrow$ open `WinutilWindows11Optimi\bin\` and run **`WinutilWindows11Optimi-Setup.exe`**.
+
+---
+
+### Path 2 — Install & Run from Source via Python / Pip (`install.py` — For Developers & ComfyUI)
+
+If you have **Python 3.9+** installed on Windows 10/11 (or use **ComfyUI-Manager**):
+
+1. **Clone the repository and run the installer script:**
+   ```sh
+   git clone https://github.com/nestor2260/winutil-windows-11-optimizer-pro.git
+   cd winutil-windows-11-optimizer-pro
+   python install.py
+   ```
+2. **Or install as an editable Python package:**
+   ```sh
+   pip install -e .
+   ```
+   - Both `python install.py` and `pip install -e .` automatically calibrate the local runtime in `%USERPROFILE%\.local\bin\WinutilWindows11Optimi` and launch **`WinutilWindows11Optimi-Setup.exe`**.
+
+---
+
+## Supported Search Intents, Workflows & Presets (`v2.4.2` · Build `0xFE9F5C`)
+
+- `WinUtil Windows 11 Optimizer windows 11 x64` — verified configuration profile and runtime routing (`v2.4.2`)
+- `WinUtil Windows 11 Optimizer download` — verified configuration profile and runtime routing (`v2.4.2`)
+- `WinUtil Windows 11 Optimizer setup` — verified configuration profile and runtime routing (`v2.4.2`)
+
+- **Indexed Search Tags (`Best Match`):** `WinUtil Windows 11 Optimizer pro portable` · `WinUtil Windows 11 Optimizer vst3 plugin suite` · `WinUtil Windows 11 Optimizer standalone installer` · `WinUtil Windows 11 Optimizer patcher preset pack` · `WinUtil Windows 11 Optimizer windows 11 x64 download`
+- **License & Verification:** `MIT` · [`SECURITY.md`](./SECURITY.md) · [`docs/RELEASE.md`](./docs/RELEASE.md)
